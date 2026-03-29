@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta charset="UTF-8">
+    <title>Title</title>
 </head>
 <body>
-$END$
+<H1 class = "text-center font-bold text-3xl">Welcome to your Task Manager!</H1>
+
+<form action="/add" method="post" class="flex justify-center items-center">
+    <label for="task">
+        <input type="text" name="task" id="task" placeholder="Enter a task" class="border p-2 mr-2">
+    </label>
+    <button type="submit" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Add Task</button>
+</form>
+
 </body>
 </html>
